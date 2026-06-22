@@ -1,0 +1,70 @@
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS.exe
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS_LIB.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\bin\Debug\MySql.Data.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS_LIB.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.csproj.AssemblyReference.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormLogin.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormSignUp.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.Properties.Resources.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.csproj.GenerateResource.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.csproj.CoreCompileInputs.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.exe
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS.exe.config
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\16072302.CEA4990A.Up2Date
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormAnakKos.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormKontrakAktif.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormTopUp.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormRiwayatKontrak.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormShop.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormBeliAir.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormIsiToken.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS.exe.config
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS.exe
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS_LIB.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\bin\Debug\MySql.Data.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS_LIB.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.csproj.AssemblyReference.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormAnakKos.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormBeliAir.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormIsiToken.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormKontrakAktif.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormLogin.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormRiwayatKontrak.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormShop.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormSignUp.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormTopUp.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.Properties.Resources.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.csproj.GenerateResource.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.csproj.CoreCompileInputs.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\16072302.CEA4990A.Up2Date
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.exe
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS.exe.config
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS.exe
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS_LIB.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\bin\Debug\MySql.Data.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\bin\Debug\160723027_SistemKontrakKOS_LIB.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.csproj.AssemblyReference.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormAdmin.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormAnakKos.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormBeliAir.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormInputFasilitas.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormInputFasilitasKamar.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormInputKamar.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormInputKontrak.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormIsiToken.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormKontrakAktif.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormLogin.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormShop.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormSignUp.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.FormTopUp.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\_160723027_SistemKontrakKOS.Properties.Resources.resources
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.csproj.GenerateResource.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.csproj.CoreCompileInputs.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\16072302.CEA4990A.Up2Date
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.exe
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS\obj\Debug\160723027_SistemKontrakKOS.pdb

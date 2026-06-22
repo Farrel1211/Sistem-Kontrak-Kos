@@ -1,0 +1,855 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos_lib\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|solutionrelative:160723027_sistemkontrakkos_lib\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|160723027_SistemKontrakKOS||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\db.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\db.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|c:\\users\\grefarrel leonard\\documents\\semester 4\\db\\myproject\\160723027_sistemkontrakkos_final!!\\160723027_sistemkontrakkos\\160723027_sistemkontrakkos\\formsignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formsignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formsignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formsignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formkontrakaktif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formkontrakaktif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formkontrakaktif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formkontrakaktif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formsignup.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formsignup.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formisitoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formisitoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formisitoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formisitoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputkontrak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputkontrak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputkontrak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputkontrak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputkamar.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputkamar.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputkamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputkamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputkamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputkamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputfasilitaskamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputfasilitaskamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputfasilitaskamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputfasilitaskamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputfasilitas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputfasilitas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputfasilitas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputfasilitas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formbeliair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formbeliair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formbeliair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formbeliair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formanakkos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formanakkos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formanakkos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formanakkos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formkontrakaktif.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formkontrakaktif.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputkontrak.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputkontrak.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputfasilitaskamar.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputfasilitaskamar.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputfasilitas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputfasilitas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formanakkos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formanakkos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos_lib\\transaksishop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|solutionrelative:160723027_sistemkontrakkos_lib\\transaksishop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos_lib\\pengguna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|solutionrelative:160723027_sistemkontrakkos_lib\\pengguna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos_lib\\kontrak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|solutionrelative:160723027_sistemkontrakkos_lib\\kontrak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos_lib\\kamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|solutionrelative:160723027_sistemkontrakkos_lib\\kamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos_lib\\fasilitaskamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|solutionrelative:160723027_sistemkontrakkos_lib\\fasilitaskamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos_lib\\fasilitas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92699CEE-4DFE-42BB-A15F-0FE7216BB418}|160723027_SistemKontrakKOS_LIB\\160723027_SistemKontrakKOS_LIB.csproj|solutionrelative:160723027_sistemkontrakkos_lib\\fasilitas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formtopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formtopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formtopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formtopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\forminputkamar.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\forminputkamar.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formadmin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formadmin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataFasilitas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataKamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formisitoken.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formisitoken.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\formlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\formlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_sistemkontrakkos\\db.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E937F1A-CB2F-44D3-9AB7-00DD3C8F8E6A}|160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj|solutionrelative:160723027_sistemkontrakkos\\db.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataKamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataFasilitas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\App.config",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\App.config",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\App.config",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-11T04:17:07.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Koneksi.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\Koneksi.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS_LIB\\Koneksi.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\Koneksi.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS_LIB\\Koneksi.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAYwGUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T05:08:46.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "160723027_SistemKontrakKOS",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-06-11T05:13:55.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "db.settings",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\db.settings",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\db.settings",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\db.settings",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\db.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-06-11T04:03:36.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormSignUp.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormSignUp.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormSignUp.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormSignUp.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormSignUp.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T03:54:52.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormLogin.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormLogin.cs [Design]",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T04:55:06.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormKontrakAktif.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormKontrakAktif.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormKontrakAktif.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormKontrakAktif.cs [Design]",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormKontrakAktif.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T15:22:23.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormKontrakAktif.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormKontrakAktif.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormKontrakAktif.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormKontrakAktif.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormKontrakAktif.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAAABAAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T15:26:24.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormSignUp.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormSignUp.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormSignUp.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormSignUp.cs [Design]",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormSignUp.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T03:32:20.006Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormAdmin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormAdmin.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormAdmin.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormAdmin.cs [Design]",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T16:01:45.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormLogin.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormLogin.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormLogin.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAwwGwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T04:55:50.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormShop.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormShop.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormShop.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormShop.cs [Design]",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormShop.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T17:18:46.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormShop.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormShop.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormShop.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormShop.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormShop.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAkwEgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T17:49:42.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormSignUp.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormSignUp.Designer.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormSignUp.Designer.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormSignUp.Designer.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormSignUp.Designer.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAAABYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T02:12:16.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormIsiToken.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormIsiToken.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormIsiToken.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormIsiToken.cs [Design]",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormIsiToken.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T05:25:54.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormIsiToken.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormIsiToken.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormIsiToken.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormIsiToken.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormIsiToken.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAswGIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T10:16:06.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormInputKontrak.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputKontrak.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputKontrak.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputKontrak.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormInputKontrak.cs",
+              "ViewState": "AQIAAE4AAAAAAAAAAAAswHkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T15:21:45.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormInputKontrak.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputKontrak.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputKontrak.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputKontrak.cs [Design]",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputKontrak.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T15:12:12.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormInputKamar.resx",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputKamar.resx",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputKamar.resx",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputKamar.resx",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormInputKamar.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-06-23T19:24:39.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormInputKamar.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputKamar.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputKamar.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputKamar.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormInputKamar.cs",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAswIUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T22:40:23.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FormInputKamar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputKamar.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputKamar.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputKamar.cs [Design]",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputKamar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T22:40:21.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormInputFasilitasKamar.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputFasilitasKamar.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputFasilitasKamar.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputFasilitasKamar.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormInputFasilitasKamar.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAswGsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T22:59:13.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FormInputFasilitasKamar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputFasilitasKamar.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputFasilitasKamar.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputFasilitasKamar.cs [Design]",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputFasilitasKamar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T22:58:34.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FormInputFasilitas.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputFasilitas.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputFasilitas.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputFasilitas.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormInputFasilitas.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAkwD4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T05:16:59.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormInputFasilitas.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputFasilitas.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputFasilitas.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputFasilitas.cs [Design]",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputFasilitas.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T22:50:18.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FormAnakKos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormAnakKos.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormAnakKos.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormAnakKos.cs [Design]",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormAnakKos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T07:18:04.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FormAnakKos.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormAnakKos.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormAnakKos.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormAnakKos.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormAnakKos.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAgwDsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T17:17:58.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FormBeliAir.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormBeliAir.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormBeliAir.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormBeliAir.cs [Design]",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormBeliAir.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T05:47:58.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FormBeliAir.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormBeliAir.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormBeliAir.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormBeliAir.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormBeliAir.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAwwGUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T11:02:44.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FormKontrakAktif.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormKontrakAktif.Designer.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormKontrakAktif.Designer.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormKontrakAktif.Designer.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormKontrakAktif.Designer.cs",
+              "ViewState": "AQIAAK0AAAAAAAAAAADgv8MAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T19:21:24.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FormInputKontrak.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputKontrak.Designer.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputKontrak.Designer.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputKontrak.Designer.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormInputKontrak.Designer.cs",
+              "ViewState": "AQIAAHoAAAAAAAAAAADgv5gAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T19:20:47.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FormInputFasilitasKamar.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputFasilitasKamar.Designer.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputFasilitasKamar.Designer.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputFasilitasKamar.Designer.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormInputFasilitasKamar.Designer.cs",
+              "ViewState": "AQIAAH8AAAAAAAAAAAAvwIcAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T23:57:02.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FormInputFasilitas.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputFasilitas.Designer.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputFasilitas.Designer.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputFasilitas.Designer.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormInputFasilitas.Designer.cs",
+              "ViewState": "AQIAAHgAAAAAAAAAAADgv44AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T19:18:54.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FormAnakKos.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormAnakKos.Designer.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormAnakKos.Designer.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormAnakKos.Designer.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormAnakKos.Designer.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAADgvzUAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T15:34:16.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FormAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormAdmin.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormAdmin.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormAdmin.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormAdmin.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAA3wEMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T06:08:02.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TransaksiShop.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\TransaksiShop.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS_LIB\\TransaksiShop.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\TransaksiShop.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS_LIB\\TransaksiShop.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAuwDMAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T05:43:01.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Pengguna.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\Pengguna.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS_LIB\\Pengguna.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\Pengguna.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS_LIB\\Pengguna.cs",
+              "ViewState": "AQIAAO4AAAAAAAAAAAAqwL4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T01:01:14.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Kontrak.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\Kontrak.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS_LIB\\Kontrak.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\Kontrak.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS_LIB\\Kontrak.cs",
+              "ViewState": "AQIAAGwAAAAAAAAAAAAUwHsAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T01:54:23.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Kamar.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\Kamar.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS_LIB\\Kamar.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\Kamar.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS_LIB\\Kamar.cs",
+              "ViewState": "AQIAAHIAAAAAAAAAAADwv0oAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T01:49:05.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FasilitasKamar.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\FasilitasKamar.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS_LIB\\FasilitasKamar.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\FasilitasKamar.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS_LIB\\FasilitasKamar.cs",
+              "ViewState": "AQIAAC4AAAAAAAAAAAAQwEgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T02:08:50.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Fasilitas.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\Fasilitas.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS_LIB\\Fasilitas.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS_LIB\\Fasilitas.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS_LIB\\Fasilitas.cs",
+              "ViewState": "AQIAAGcAAAAAAAAAAAAwwAkAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T02:00:56.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FormTopUp.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormTopUp.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormTopUp.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormTopUp.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormTopUp.cs",
+              "ViewState": "AQIAADEAAAAAAAAAAADwv0gAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T16:33:51.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FormTopUp.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormTopUp.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormTopUp.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormTopUp.cs [Design]",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormTopUp.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T15:24:35.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FormInputKamar.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputKamar.Designer.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormInputKamar.Designer.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormInputKamar.Designer.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormInputKamar.Designer.cs",
+              "ViewState": "AQIAAIsAAAAAAAAAAAAQwJkAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T23:59:51.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "FormAdmin.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormAdmin.Designer.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormAdmin.Designer.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormAdmin.Designer.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormAdmin.Designer.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAAAmwF0AAACIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T23:14:09.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FormInputDataFasilitas.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataFasilitas.cs",
+              "RelativeDocumentMoniker": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataFasilitas.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataFasilitas.cs",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataFasilitas.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T15:53:56.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "FormInputDataKamar.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataKamar.cs",
+              "RelativeDocumentMoniker": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataKamar.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataKamar.cs",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataKamar.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T05:53:00.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "FormInputDataKamar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataKamar.cs",
+              "RelativeDocumentMoniker": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataKamar.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataKamar.cs [Design]",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataKamar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T15:54:32.53Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "FormInputDataFasilitas.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataFasilitas.cs",
+              "RelativeDocumentMoniker": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataFasilitas.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataFasilitas.cs",
+              "RelativeToolTip": "..\\..\\160723027_SistemKontrakKOS - NEW\\160723027_SistemKontrakKOS\\FormInputDataFasilitas.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAUwBcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T05:27:44.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "FormIsiToken.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormIsiToken.Designer.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormIsiToken.Designer.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormIsiToken.Designer.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormIsiToken.Designer.cs",
+              "ViewState": "AQIAAFUAAAAAAAAAAAAgwG0AAABJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T10:17:36.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\Program.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\Program.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\Program.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\Program.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAASwBIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T03:33:03.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "FormLogin.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormLogin.Designer.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\FormLogin.Designer.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\FormLogin.Designer.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\FormLogin.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T04:54:24.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "db.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\db.Designer.cs",
+              "RelativeDocumentMoniker": "160723027_SistemKontrakKOS\\db.Designer.cs",
+              "ToolTip": "C:\\Users\\Grefarrel Leonard\\Documents\\SEMESTER 4\\DB\\myPROJECT\\160723027_SistemKontrakKOS_FINAL!!\\160723027_SistemKontrakKOS\\160723027_SistemKontrakKOS\\db.Designer.cs",
+              "RelativeToolTip": "160723027_SistemKontrakKOS\\db.Designer.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T04:15:11.773Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

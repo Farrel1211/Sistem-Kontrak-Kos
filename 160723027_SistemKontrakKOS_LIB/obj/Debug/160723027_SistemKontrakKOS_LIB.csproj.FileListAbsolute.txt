@@ -1,0 +1,24 @@
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS_LIB\bin\Debug\160723027_SistemKontrakKOS_LIB.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS_LIB\bin\Debug\160723027_SistemKontrakKOS_LIB.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS_LIB\bin\Debug\MySql.Data.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS_LIB\obj\Debug\160723027_SistemKontrakKOS_LIB.csproj.AssemblyReference.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS_LIB\obj\Debug\160723027_SistemKontrakKOS_LIB.csproj.CoreCompileInputs.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS_LIB\obj\Debug\16072302.F27B7964.Up2Date
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS_LIB\obj\Debug\160723027_SistemKontrakKOS_LIB.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS\160723027_SistemKontrakKOS_LIB\obj\Debug\160723027_SistemKontrakKOS_LIB.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS_LIB\bin\Debug\160723027_SistemKontrakKOS_LIB.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS_LIB\bin\Debug\160723027_SistemKontrakKOS_LIB.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS_LIB\bin\Debug\MySql.Data.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS_LIB\obj\Debug\160723027_SistemKontrakKOS_LIB.csproj.AssemblyReference.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS_LIB\obj\Debug\160723027_SistemKontrakKOS_LIB.csproj.CoreCompileInputs.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS_LIB\obj\Debug\16072302.F27B7964.Up2Date
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS_LIB\obj\Debug\160723027_SistemKontrakKOS_LIB.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - Copy (2)\160723027_SistemKontrakKOS_LIB\obj\Debug\160723027_SistemKontrakKOS_LIB.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS_LIB\bin\Debug\160723027_SistemKontrakKOS_LIB.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS_LIB\bin\Debug\160723027_SistemKontrakKOS_LIB.pdb
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS_LIB\bin\Debug\MySql.Data.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS_LIB\obj\Debug\160723027_SistemKontrakKOS_LIB.csproj.AssemblyReference.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS_LIB\obj\Debug\160723027_SistemKontrakKOS_LIB.csproj.CoreCompileInputs.cache
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS_LIB\obj\Debug\16072302.F27B7964.Up2Date
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS_LIB\obj\Debug\160723027_SistemKontrakKOS_LIB.dll
+C:\Users\Grefarrel Leonard\Documents\SEMESTER 4\DB\myPROJECT\160723027_SistemKontrakKOS - NEW\160723027_SistemKontrakKOS_LIB\obj\Debug\160723027_SistemKontrakKOS_LIB.pdb
